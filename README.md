@@ -12,7 +12,7 @@ Based in Chengdu, Sichuan. I walk the factory in person, run nine checks, and re
 
 Before you negotiate with a Chinese supplier or pay a deposit, you need to know what is actually on the ground. I go to the factory for you, check the facts that only a site visit can settle, and report what I saw — in plain English, within 48 hours.
 
-I do **not** sell sourcing, negotiation or quality inspection services. I am the buyer's independent eyes on the factory floor.
+I do **not** sell sourcing, negotiation or order follow-up. I am the buyer's independent eyes on the factory floor — the brief states only what I saw, on the day; it is not a quality certificate and carries no quality guarantee.
 
 ## What you get
 
@@ -47,7 +47,8 @@ I report what I saw. You keep the commercial relationship.
 ## Fees
 
 - **From USD 300 per 8-hour working day on site**, plus travel at cost
-- 50% payable to confirm the date; balance after the brief is delivered
+- Or **5–10% of purchase value**, agreed per order
+- 50% payable to confirm the date
 - Several factories on one trip share the day
 
 ## Track record
@@ -56,7 +57,7 @@ I report what I saw. You keep the commercial relationship.
 - **20+ on-site assignments a year**, 50+ source suppliers checked across Sichuan–Chongqing
 - **RMB 2.6 million** purchase value verified in 2026 (RMB 1.2 million in year one)
 - Clients in the **US and EU**
-- Categories verified: coffee equipment (new and used), coffee beans, tea sets and tea, food, baijiu, silk and textiles, ceramics and glass, home and gifts, packaging, power equipment and parts, machinery parts
+- Categories verified: coffee equipment (new and used), coffee beans, tea sets and tea, food, baijiu, silk and textiles, ceramics and glass, home and gifts, packaging, hardware and daily goods, power equipment and parts, machinery parts
 
 ## Selected cases (anonymised, text only)
 
@@ -85,7 +86,7 @@ No client names, order amounts or order details are disclosed.
 | **Location** | Chengdu, Sichuan, China — travels anywhere in China (western and inland China first) |
 | **Languages** | Native Chinese; written English; AI-assisted translation for calls |
 | **Education** | Associate degree (verifiable on CHSI) |
-| **Experience** | 30 years in Chinese manufacturing and procurement; 3+ years of on-site verification for overseas buyers |
+| **Experience** | 25 years in advertising and media as Marketing Director (AirMedia Group Sichuan, Nasdaq-listed, and others); 3+ years of on-site verification for overseas buyers |
 | **Focus** | Pre-negotiation factory verification — the facts before you pay a deposit |
 
 ## How to start
