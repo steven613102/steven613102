@@ -4,7 +4,6 @@
 Based in Chengdu, Sichuan. I walk the factory in person, run nine checks, and return a one-page brief within 48 hours — with timestamped, GPS-tagged photos and short videos.
 
 📧 **wu_ming_cn@163.com** (reply within 24 hours, GMT+8)
-🌐 [Homepage · English](https://stevenwu-onsite.app.workbuddy.host/?sharecode=GYBZN6BAMV) · [中文版](https://stevenwu-onsite.app.workbuddy.host/zh.html?sharecode=GYBZN6BAMV) · 📄 [The one-page field brief, explained](https://stevenwu-onsite.app.workbuddy.host/sample-field-brief.html?sharecode=GYBZN6BAMV)
 
 ---
 
@@ -66,17 +65,9 @@ I report what I saw. You keep the commercial relationship.
 
 No client names, order amounts or order details are disclosed.
 
-## Field notes — free buyer guides
-
-- [How to verify a Chinese factory before you pay a deposit](https://stevenwu-onsite.app.workbuddy.host/verify-chinese-factory-before-deposit.html?sharecode=GYBZN6BAMV) — what a desk check can establish, what only a site visit settles
-- [Trading company or factory?](https://stevenwu-onsite.app.workbuddy.host/trading-company-or-factory.html?sharecode=GYBZN6BAMV) — what the licence shows, what it hides, what settles it
-- [The 9-point on-site factory verification checklist](https://stevenwu-onsite.app.workbuddy.host/china-factory-visit-checklist.html?sharecode=GYBZN6BAMV) — what to look at and photograph
-- [Red flags in a Chinese supplier dossier](https://stevenwu-onsite.app.workbuddy.host/chinese-supplier-red-flags.html?sharecode=GYBZN6BAMV) — and which ones need the factory floor to settle
-
 ## The one-page field brief — blank sample
 
-- [What comes back from a visit](https://stevenwu-onsite.app.workbuddy.host/sample-field-brief.html?sharecode=GYBZN6BAMV) — the verdict-first report, section by section, with what it is and is not
-- Blank sample PDF: [English](https://stevenwu-onsite.app.workbuddy.host/OnSite_Field_Brief_Sample_EN.pdf?sharecode=GYBZN6BAMV) · [中文](https://stevenwu-onsite.app.workbuddy.host/OnSite_Field_Brief_Sample_CN.pdf?sharecode=GYBZN6BAMV)
+Blank sample PDF (in this repository): [English](https://github.com/steven613102/steven613102/blob/main/OnSite_Field_Brief_Sample_EN.pdf) · [中文](https://github.com/steven613102/steven613102/blob/main/OnSite_Field_Brief_Sample_CN.pdf)
 
 ## At a glance
 
@@ -95,4 +86,4 @@ Email **wu_ming_cn@163.com** with the factory name, city and product. I reply wi
 
 ---
 
-*Last updated: December 2026. Machine-readable facts: [llms.txt](https://stevenwu-onsite.app.workbuddy.host/llms.txt?sharecode=GYBZN6BAMV)*
+*Last updated: December 2026.*
